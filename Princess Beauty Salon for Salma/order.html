@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>طلب المنتجات — صالون سلمى</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">صالون سلمى</a>
+      <nav class="menu">
+        <a href="index.html">الرئيسية</a>
+        <a href="catalog.html">الكتالوج</a>
+        <a href="order.html" class="active">الطلب</a>
+        <a href="about.html">عن الصالون</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>نموذج الطلب</h1>
+    <form class="order-form">
+      <label>الاسم الكامل</label>
+      <input type="text" name="name" required>
+      <label>الهاتف</label>
+      <input type="tel" name="phone" required>
+      <label>المنتجات المطلوبة</label>
+      <textarea name="products" placeholder="اكتب أسماء المنتجات والكميات هنا..." required></textarea>
+      <label>عنوان التوصيل</label>
+      <input type="text" name="address" required>
+      <button type="submit">إرسال الطلب</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 صالون سلمى للتجميل</p>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
+
